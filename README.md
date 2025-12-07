@@ -20,14 +20,14 @@ On December 3, 2025, the React team disclosed a critical security vulnerability 
 ### One-liner Install & Run
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/hikmatron/react-vuln-scanner/main/scan-react-vuln.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/umairahmadh/react-vuln-scanner/main/scan-react-vuln.sh | sudo bash
 ```
 
 ### Manual Installation
 
 ```bash
 # Download
-curl -O https://raw.githubusercontent.com/hikmatron/react-vuln-scanner/main/scan-react-vuln.sh
+curl -O https://raw.githubusercontent.com/umairahmadh/react-vuln-scanner/main/scan-react-vuln.sh
 
 # Make executable
 chmod +x scan-react-vuln.sh
@@ -39,7 +39,7 @@ sudo ./scan-react-vuln.sh
 ### System-wide Installation
 
 ```bash
-sudo curl -o /usr/local/bin/scan-react-vuln https://raw.githubusercontent.com/hikmatron/react-vuln-scanner/main/scan-react-vuln.sh
+sudo curl -o /usr/local/bin/scan-react-vuln https://raw.githubusercontent.com/umairahmadh/react-vuln-scanner/main/scan-react-vuln.sh
 sudo chmod +x /usr/local/bin/scan-react-vuln
 
 # Now run from anywhere
